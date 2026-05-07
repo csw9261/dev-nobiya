@@ -1,0 +1,55 @@
+{
+  "name": "dev-nobiya",
+  "version": "0.1.0-beta.1",
+  "description": "Autonomous development pipeline CLI that implements issue tracker todos using Claude AI",
+  "type": "module",
+  "license": "MIT",
+  "author": "csw9261",
+  "homepage": "https://github.com/csw9261/dev-nobiya",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/csw9261/dev-nobiya.git"
+  },
+  "bugs": {
+    "url": "https://github.com/csw9261/dev-nobiya/issues"
+  },
+  "keywords": [
+    "claude",
+    "ai",
+    "automation",
+    "cli",
+    "linear",
+    "jira",
+    "github",
+    "issue-tracker",
+    "autonomous",
+    "developer-tools"
+  ],
+  "bin": {
+    "dev-nobiya": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.4.2",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "execa": "^9.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist/",
+    "prompts/"
+  ]
+}

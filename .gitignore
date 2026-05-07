@@ -1,0 +1,19 @@
+# 환경변수 (절대 커밋 금지)
+.env
+.env.*
+
+# 개발 전용
+.mcp.json
+.claude/
+CLAUDE.md
+
+# dev-nobiya 런타임 파일
+.dev-nobiya/.env
+.dev-nobiya/runs/
+
+# Node.js
+node_modules/
+dist/
+
+# macOS
+.DS_Store
